@@ -2,7 +2,7 @@
 interface IProps {
     score?: string;
     fullScore?: string;
-    logoSrc: string;
+    logoSrc?: string;
 }
 const props = withDefaults(defineProps<IProps>(), {
     score: "10",

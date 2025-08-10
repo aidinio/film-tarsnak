@@ -11,7 +11,9 @@ const globalStore = useGlobalStore()
         <AppSideCardSkeleton />
     </div>
     <div v-else class="flex flex-col gap-1">
-        <AppSideCard v-for="episode in globalStore.state.data?.episodes" :key="episode.number"
-            :cover-src="episode.poster" :title="episode.title" season="1" :episode="String(episode.number)" :enabled="episode.number === 2"/>
+        <AppSideCard 
+            v-for="episode in globalStore.state.data?.episodes" :key="episode.number"
+            :cover-src="episode.poster" :title="episode.title" season="1" :episode="String(episode.number)"
+            :enabled="episode.number === 2" />
     </div>
 </template>

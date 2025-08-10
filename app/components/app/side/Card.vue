@@ -45,7 +45,7 @@ const props = defineProps<IProps>();
                 فصل {{ season }} - قسمت {{ episode }}
             </span>
             <div class="flex gap-1">
-                <AppSideTag v-for="tag in tagsData" :="tag" :key="tag.text" />
+                <AppSideTag v-for="tag in tagsData" :key="tag.text" :="tag" />
             </div>
         </div>
     </div>
