@@ -1,6 +1,6 @@
 <template>
     <ul class="flex gap-1 items-center p-2">
-        <IconArrowLeft />
+        <IconArrowLeft color="#5A5E66" />
         <li>
             <AppNavButton>
                 <IconBell />

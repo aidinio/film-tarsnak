@@ -11,9 +11,6 @@ export default defineNuxtConfig({
         dir: "rtl",
         lang: "fa"
       },
-      bodyAttrs: {
-        class: "bg-gray-100 h-[100vh] text-white"
-      }
     }
   },
   vite: {

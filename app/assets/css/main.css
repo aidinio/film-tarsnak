@@ -16,6 +16,6 @@
 }
 
 body {
-    @apply text-white;
+    @apply text-white bg-app-dark-gray;
     font-family: YekanBakh;
 }
