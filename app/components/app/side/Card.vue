@@ -6,7 +6,7 @@ interface IProps {
     title: string;
     season: string;
     episode: string;
-    tags: ITag[];
+    tags?: ITag[];
     enabled?: boolean;
 }
 
