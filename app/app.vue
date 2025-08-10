@@ -1,3 +1,3 @@
 <template>
-  تست
+  <AppNavbar />
 </template>
