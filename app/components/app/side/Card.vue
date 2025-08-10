@@ -10,7 +10,7 @@ interface IProps {
     enabled?: boolean;
 }
 
-const tags: ITag[] = [
+const tagsData: ITag[] = [
     {
         text: "",
         bg: "orange",
@@ -35,17 +35,17 @@ const props = defineProps<IProps>();
 </script>
 
 <template>
-    <div :class="['flex', {'opacity-60': !props.enabled}]">
+    <div :class="['flex gap-1 items-center', {'opacity-60': !props.enabled}]">
         <div class="w-[80px]">
             <img :src="props.coverSrc" class="w-full h-full rounded-sm" alt="">
         </div>
         <div class="flex flex-col gap-1">
-            <h3 class="uppercase">{{ title }}</h3>
+            <h3 class="uppercase font-black">{{ title }}</h3>
             <span>
                 فصل {{ season }} - قسمت {{ episode }}
             </span>
             <div class="flex gap-1">
-                <AppSideTag v-for="tag in tags" :="tag" />
+                <AppSideTag v-for="tag in tagsData" :="tag" :key="tag.text" />
             </div>
         </div>
     </div>

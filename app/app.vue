@@ -18,7 +18,6 @@ globalStore.setState({data, isLoading, isSuccess, isError})
 
 <template v-if="true">
   <div class="flex flex-col gap-4 items-center w-full">
-    {{ globalStore.state.isLoading ? "Loading..." : globalStore.state.data }}
     <AppNavbar />
     <main class="flex flex-col gap-4 container w-full">
       <AppBackButton />

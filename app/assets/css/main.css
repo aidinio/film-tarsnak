@@ -1,5 +1,6 @@
 @import "tailwindcss";
 @import "./YekanBakh/stylesheet.css";
+@import "@nuxt/ui";
 
 @theme {
     --color-app-black: #242629;

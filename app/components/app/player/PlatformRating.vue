@@ -9,6 +9,7 @@ const props = withDefaults(defineProps<IProps>(), {
     fullScore: "10",
     logoSrc: "/imdb.png"
 })
+
 </script>
 
 <template>
