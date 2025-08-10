@@ -6,6 +6,6 @@
             </div>
             <p class="font-light">پیش از شروع تماشای آنلاین وی پی ان خود را خاموش کنید</p>
         </div>
-        <a href="#" class="p-3 border-[1px] rounded-md border-app-orange bg-app-dark-gray text-app-orange">خرید اشتراک</a>
+        <NuxtLink href="#" class="p-3 border-[1px] rounded-md border-app-orange bg-app-dark-gray text-app-orange">خرید اشتراک</NuxtLink>
     </div>
 </template>

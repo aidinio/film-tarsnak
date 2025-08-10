@@ -21,7 +21,7 @@ const props = withDefaults(defineProps<IProps>(), {
             {{ props.score }}
         </div>
         <div class="size-7">
-            <img :src="props.logoSrc" alt="" class="w-full">
+            <img :src="props.logoSrc" alt="" class="w-full" >
         </div>
     </div>
 </template>

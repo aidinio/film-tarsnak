@@ -24,10 +24,7 @@ globalStore.setState({data, isLoading, isSuccess, isError})
       <AppMovieTitle />
       <div class="flex gap-6">
         <div class="flex flex-col grow gap-2">
-          <div class="w-full h-[500px] bg-gray-500 flex items-center justify-center gap-1">
-            Play
-            <IconPlay />
-          </div>
+          <AppPlayerPlaceholder />
           <div class="flex justify-between items-center">
             <AppPlayerSelector />
             <AppPlayerDebug />
