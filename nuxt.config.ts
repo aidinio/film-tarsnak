@@ -2,5 +2,13 @@
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
   devtools: { enabled: true },
-  modules: ['@nuxt/eslint', '@nuxt/image']
+  modules: ['@nuxt/eslint', '@nuxt/image', '@nuxtjs/tailwindcss'],
+  app: {
+    head: {
+      htmlAttrs: {
+        dir: "rtl",
+        lang: "fa"
+      }
+    }
+  }
 })
