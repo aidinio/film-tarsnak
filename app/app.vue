@@ -1,30 +1,16 @@
-<script setup lang="ts">
-import { AppPlayerButton } from '#components';
-
-</script>
-
 <template>
   <div class="flex flex-col gap-4 items-center w-full">
     <AppNavbar />
     <main class="flex flex-col gap-4 container w-full">
       <AppBackButton />
-      <div class="flex items-center justify-between">
-        <div class="flex gap-2 items-center">
-          <AppPlayerQualityIndicator />
-          <AppPlayerTitle />
+      <AppMovieTitle />
+      <div class="flex gap-6">
+        <div class="flex-col grow"> <!-- Player and below --> 
+          <div class="w-full h-[500px] bg-gray-500 flex items-center justify-center gap-1">
+            Play <IconPlay />
+          </div>
         </div>
-        <div class="flex gap-2 items-center">
-          <AppPlayerEpisode />
-          <AppPlayerQualityDropdown />
-          <AppPlayerUserRating />
-          <AppPlayerPlatformRating logoSrc="/imdb.png" />
-          <AppPlayerButton>
-            <IconBookmark />
-          </AppPlayerButton>
-          <AppPlayerButton>
-            <IconShare />
-          </AppPlayerButton>
-        </div>
+        <AppSidebar />
       </div>
     </main>
   </div>
