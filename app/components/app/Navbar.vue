@@ -1,5 +1,5 @@
 <template>
-    <nav class=" bg-[#242629] flex justify-center">
+    <nav class=" bg-[#242629] flex justify-center w-full py-2">
         <div class="flex items-center justify-between container">
             <AppNavLinks />
             <AppNavActions />
