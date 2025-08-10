@@ -13,6 +13,7 @@
             <AppPlayerSelector />
             <AppPlayerDebug />
           </div>
+          <AppPlayerWarning />
         </div>
         <AppSidebar />
       </div>
